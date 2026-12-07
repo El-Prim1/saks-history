@@ -40,7 +40,7 @@
   data.sites.forEach((site, index) => {
     const card = document.createElement('article');
     card.className = 'site-card';
-    card.innerHTML = `<div class="site-visual" role="img" aria-label="${site.alt}" style="background-image:url('${site.image}')"><span class="site-index">ПАМЯТНИК 0${index + 1}</span></div><div class="site-card-content"><span class="site-region">${site.place}</span><h3>${site.name}</h3><p>${site.text}</p></div>`;
+    card.innerHTML = `<div class="site-visual" role="img" aria-label="${site.alt}" style="background-image:url('${site.image}')"><span class="site-index">ПАМЯТНИК 0${index + 1}</span><a class="site-image-credit" href="${site.creditUrl}" target="_blank" rel="noreferrer" aria-label="Источник и лицензия изображения: ${site.credit}">${site.credit}</a></div><div class="site-card-content"><span class="site-region">${site.place}</span><h3>${site.name}</h3><p>${site.text}</p></div>`;
     siteGrid.append(card);
   });
   const sourceList = document.querySelector('#source-list');
